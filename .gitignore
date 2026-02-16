@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_chat.txt
+*.ipynb
+.ipynb_checkpoints/
+.vscode/
+.env
